@@ -1,0 +1,26 @@
+/* Constrained Hierarchical Selection paper: formula styling (no maths library) */
+.paper .fm{font-style:normal;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.9;white-space:nowrap;text-align:left}
+.paper .fm .row{display:block;padding:2px 0}
+.paper .fm .row.ind{padding-left:2.2em}
+.paper .m{font-family:Georgia,'Times New Roman',serif;white-space:nowrap}
+.paper .m i,.paper .fm i{font-style:italic}
+.paper .m sub,.paper .m sup,.paper .fm sub,.paper .fm sup{font-size:max(12px,.7em);line-height:0}
+.paper .op{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 .15em}
+.paper .op .sym{font-size:1.5em;line-height:1}
+.paper .op .lim{font-size:max(12px,.68em);line-height:1.1;white-space:nowrap}
+.paper .frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 .2em}
+.paper .frac .num{border-bottom:1px solid currentColor;padding:0 .3em;line-height:1.2}
+.paper .frac .den{padding:0 .3em;line-height:1.2}
+.paper .kicker{font-weight:bold}
+.paper .back{margin:0 0 6px}
+.paper .abstract{border-left:3px solid var(--blue);padding:4px 0 4px 18px;margin:20px 0 10px}
+.paper .abstract p{margin:0}
+.paper ol.oq{margin:0 0 18px}
+.paper .refs li{list-style:none;margin-left:-26px}
+@media(max-width:680px){.paper .fm{font-size:17px}}
+/* portfolio.css styles every <i> as a 21px blue Arial icon; undo that for maths variables */
+.paper i{font:inherit;font-style:italic;color:inherit;float:none;margin:0}
+/* figures on the symmetric groups page */
+.paper figure.symfig{margin:18px 0 22px;text-align:center}
+.paper figure.symfig img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fbfaf7}
+.paper figure.symfig figcaption{font:14px/1.5 Arial,sans-serif;color:var(--muted);margin-top:6px;text-align:left}

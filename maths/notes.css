@@ -1,0 +1,31 @@
+/* Research notes: statement boxes, status chips, formulas (used with paper.css; no maths library) */
+
+
+.notes h3{scroll-margin-top:16px}
+.notes .toc ol{list-style:none;padding-left:0}
+.notes .toc ol ol{padding-left:22px;margin:2px 0 6px}
+.notes .stmt{border-left:3px solid var(--blue);background:#fcfbf8;border-radius:0 6px 6px 0;padding:12px 16px 2px;margin:16px 0 18px}
+.notes .stmt.conj{border-left-color:#85601a;background:#fdfaf2}
+.notes .stmt p{margin:0 0 10px}
+.notes .lab{font-weight:bold}
+.notes .proof{color:#34464b}
+.notes .proof em:first-child{font-style:italic;font-weight:bold}
+.notes .motive{border-left:2px solid var(--line);padding-left:14px}
+.notes .meta{background:#f4f2ec;border-radius:6px;padding:10px 16px 1px;margin:14px 0 16px}
+.notes .meta p{font:15px/1.6 Arial,sans-serif;color:#34464b}
+.notes .provline{font:15px/1.6 Arial,sans-serif;color:var(--muted)}
+.notes .fm{white-space:normal;font-size:18px;overflow-x:auto}
+.notes .fm .m{margin-right:.2em}
+.notes .ov{text-decoration:overline}
+.notes .st{display:inline-block;font:12px/1.3 Arial,sans-serif;letter-spacing:.02em;border-radius:20px;padding:2px 10px;margin:0 4px 2px 0;white-space:nowrap;background:#e8ecef;color:#2b3d45;font-style:normal}
+.notes .st.open{background:#fbe9c7;color:#78510b}
+.notes .st.supp{background:#e1f1ea;color:#0a5d49}
+.notes .st.est{background:#dde9f6;color:#155893}
+.notes .st.ans{background:#e6e3dc;color:#3f3a2f}
+.notes .st.known{background:#e8e4f4;color:#4b3c80}
+.notes .st.vague{background:#f1e2e2;color:#7a2d2d}
+.notes .tablewrap td .m{white-space:normal}
+.notes ol.refs{padding-left:26px}
+.notes ol.refs li{list-style:decimal;margin-left:0}
+@media(max-width:680px){.notes .fm{font-size:16px;padding:8px 10px}.notes .stmt{padding:10px 12px 2px}.notes .m{white-space:normal}.notes .frac,.notes .op{white-space:nowrap}}
+@media(prefers-color-scheme:dark){.notes .stmt,.notes .stmt.conj,.notes .meta{background:var(--surface)}.notes .stmt.conj{border-left-color:#e0b563}.notes .stmt .fm{background:var(--surface-raised)}.notes .proof,.notes .meta p{color:var(--muted)}}
